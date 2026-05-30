@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="淡雪">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light-snow';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佚雨</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品列表</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="site-container">
+        <header>
+            <div class="logo"><a href="index.html">留白</a></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">首頁</a></li>
+                    <li><a href="stories.html" class="active">小說</a></li>
+                    <li><a href="frost.html">霜心雨聚</a></li>
+                    <li><a href="about.html">好奇嗎</a></li>
+                </ul>
+                <div class="controls">
+                    <button class="btn-control" id="theme-toggle">切換主題</button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <h2 class="page-title">小說</h2>
+
+            <section class="category-section">
+                <h3 class="category-title">分類 一</h3>
+                <div class="story-grid">
+                    <a href="story.html" class="story-card">
+                        <h3>長篇故事的起點</h3>
+                        <p>關於林櫝宇在那個漫長午後的抉擇。有些記憶像落雪，悄無聲息卻積壓成疾。</p>
+                    </a>
+                    <a href="story.html" class="story-card">
+                        <h3>落葉與撞球桌</h3>
+                        <p>清脆的擊球聲在安靜的球館內迴盪，他凝視著運行的軌跡，思考著那些無法修正的偏差。</p>
+                    </a>
+                </div>
+            </section>
+
+            <section class="category-section">
+                <h3 class="category-title">分類 二</h3>
+                <div class="story-grid">
+                    <a href="story.html" class="story-card">
+                        <h3>午後的群青</h3>
+                        <p>當陽光穿透高窗落在木質地板上，那是屬於校園特有的、沉靜而略帶憂鬱的藍。</p>
+                    </a>
+                </div>
+            </section>
+
+            <section class="category-section">
+                <h3 class="category-title">分類 三</h3>
+                <div class="story-grid">
+                    <a href="story.html" class="story-card">
+                        <h3>未完的賦格</h3>
+                        <p>我們在冬日的盡頭告別，不帶任何情緒，一如落入掌心即逝的雪花。</p>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 佚雨. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="淡雪">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light-snow';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佚雨</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>閱讀故事</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="site-container">
+        <header>
+            <div class="logo"><a href="index.html">留白</a></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">首頁</a></li>
+                    <li><a href="stories.html" class="active">小說</a></li>
+                    <li><a href="frost.html">霜心雨聚</a></li>
+                    <li><a href="about.html">好奇嗎</a></li>
+                </ul>
+                <div class="controls">
+                    <button class="btn-control" id="theme-toggle">切換主題</button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <article>
+                <div class="article-header">
+                    <div class="article-meta">分類 一 / 2026.05</div>
+                    <h2 class="article-title">長篇故事的起點</h2>
+                </div>
+                <div class="article-content">
+                    <p>林櫝宇站在舊校舍的走廊盡頭，窗外正下著極淡的雪。那些細小的白色結晶在半空中懸停、打轉，最後落到冰冷的窗沿上，轉瞬化為透明的水珠。他伸出手，隔著玻璃試圖去描摹那些雪花的形狀。</p>
+                    <p>走廊裡很安靜，只有遠處偶爾傳來的、模糊的體育課哨音。這種清冷而高傲的氛圍讓他感到一絲久違的安心。在這個世界上，能夠接納所有寂寞與不安的，或許也只有這樣不著痕跡的冬日了。</p>
+                    <p>他轉過身，看向手中的筆記本。扉頁上用黑色的鋼筆字寫著幾行字，字跡清秀卻邊角銳利。那是一段關於夜行的敘事，字裡行間透著淡淡的哀傷。他知道自己一直在尋找某種共鳴，一種不需要言語就能傳遞的溫柔。</p>
+                    <p>窗外的雪似乎更淡了，天空中泛著一層極淺的、近乎溫暖的微黃。他合上筆記本，深深吸了一口帶有涼意的空氣。故事才剛剛開始，而他已經準備好，去記錄那些即將在冷冽中消逝的、卻又無比真實的痕跡。</p>
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <p>© 2026 佚雨. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/theme.js"></script>
+</body>
+</html>

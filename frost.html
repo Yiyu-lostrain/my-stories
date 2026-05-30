@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="淡雪">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light-snow';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佚雨</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>霜心雨聚</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="site-container">
+        <header>
+            <div class="logo"><a href="index.html">留白</a></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">首頁</a></li>
+                    <li><a href="stories.html">小說</a></li>
+                    <li><a href="frost.html" class="active">霜心雨聚</a></li>
+                    <li><a href="about.html">好奇嗎</a></li>
+                </ul>
+                <div class="controls">
+                    <button class="btn-control" id="theme-toggle">切換主題</button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="frost-center">
+                <div class="frost-text" id="daily-frost-content">
+                    </div>
+            </section>
+        </main>
+
+<script src="js/theme.js"></script>
+<script src="js/daily.js"></script>
+
+        <footer>
+            <p>© 2026 佚雨. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/theme.js"></script>
+</body>
+</html>
